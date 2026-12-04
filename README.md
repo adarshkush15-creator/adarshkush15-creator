@@ -1,5 +1,14 @@
 # 💫 About Me:
-i'm currently an student and studying btech cse aiml<br>
+I’m a first-year B.Tech Computer Science & Engineering student at ITM Skills University with a deep curiosity for how computers work, emerging technologies, and solving complex problems.
+
+My core technical focus is on Python, Artificial Intelligence, and Web Development—enjoying everything from writing clean logic and exploring algorithms to building practical web applications. Beyond coursework, I actively get involved in campus tech events, including volunteering behind the scenes at inter-college hackathons like MINDSPRINT 4.0 to collaborate with peers and learn how fast-paced engineering teams operate.
+
+Core Focus & Tools:
+• Tech & Development: Python, HTML, CSS, JavaScript, Artificial Intelligence & Machine Learning
+• Workflow: VS Code, GitHub, GitHub Copilot, Replit
+• Strengths: Analytical thinking, complex problem-solving, and continuous learning
+
+Outside of code, I’m a big movie enthusiast and an avid traveler with a long-term goal of exploring the world—always looking for new perspectives, stories, and challenges to take on. I’d love to connect with fellow builders, students, and mentors to share ideas and collaborate on exciting projects!<br>
 
 
 ## 🌐 Socials:
